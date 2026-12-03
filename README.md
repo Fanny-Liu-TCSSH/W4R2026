@@ -2,7 +2,7 @@
 
 Six Stories. One Shared Humanity. / WRITE FOR RIGHTS 2026
 
-完整靜態互動網站，適合台灣高一英語與人權課程。已依教師要求加入六支官方個案影片，並準備部署至 GitHub Pages。
+完整靜態互動網站，適合台灣高一英語與人權課程。已依教師要求加入六支官方個案影片並部署。正式網址：https://fanny-liu-tcssh.github.io/W4R2026/
 
 ## 立即使用
 
