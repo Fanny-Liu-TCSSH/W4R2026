@@ -1,0 +1,18 @@
+{
+  "checks": [
+    "matching official publisher and case title",
+    "correct privacy-enhanced iframe ID",
+    "external YouTube fallback link",
+    "390px mobile layout without horizontal overflow"
+  ],
+  "tests": [
+    "el-salvador",
+    "tanzania",
+    "hong-kong",
+    "egypt",
+    "tunisia",
+    "mali"
+  ],
+  "result": "6 passed",
+  "checkedAt": "2026-12-03"
+}
