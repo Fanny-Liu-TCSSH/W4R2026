@@ -1,0 +1,21 @@
+{
+  "verifiedAt": "2026-12-03T12:18:18.017Z",
+  "embedStatus": 200,
+  "embedUrl": "https://www.youtube-nocookie.com/embed/yQ4EclnUENA?rel=0&playsinline=1",
+  "metadata": {
+    "title": "寫一封信，改變生命。平凡人寫信的行動，寫信馬拉松迎來第 25 個年頭，已經聲援超過 200 人，成功改變超過 100 多人的生命！繼續加入行動，捍衛你我的人權。",
+    "publisher": "國際特赦組織台灣分會 Amnesty International Taiwan",
+    "channel": "https://www.youtube.com/@TWAmnesty"
+  },
+  "player": {
+    "text": "",
+    "title": "寫一封信，改變生命。平凡人寫信的行動，寫信馬拉松迎來第 25 個年頭，已經聲援超過 200 人，成功改變超過 100 多人的生命！繼續加入行動，捍衛你我的人權。 - YouTube",
+    "hasPlayer": true
+  },
+  "printPreview": "screenshots/reflection-print-preview.pdf",
+  "note": "Player container and response inspected. School network availability and actual audiovisual playback remain environment-dependent.",
+  "playbackAttempt": {
+    "result": "Not verified",
+    "detail": "Player title and publisher loaded. Automated play-control attempt timed out; video remained paused with currentTime 0 and readyState 0. No claim of successful audiovisual playback."
+  }
+}

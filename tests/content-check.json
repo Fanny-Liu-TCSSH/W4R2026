@@ -1,0 +1,54 @@
+{
+  "checkedAt": "2026-12-03T12:37:57.311Z",
+  "stories": [
+    {
+      "id": "mali",
+      "basic": 113,
+      "standard": 164,
+      "imagine": 38,
+      "solidarity": 71,
+      "appeal": 98
+    },
+    {
+      "id": "hong-kong",
+      "basic": 113,
+      "standard": 165,
+      "imagine": 39,
+      "solidarity": 79,
+      "appeal": 110
+    },
+    {
+      "id": "egypt",
+      "basic": 112,
+      "standard": 163,
+      "imagine": 41,
+      "solidarity": 74,
+      "appeal": 103
+    },
+    {
+      "id": "tanzania",
+      "basic": 115,
+      "standard": 170,
+      "imagine": 39,
+      "solidarity": 75,
+      "appeal": 116
+    },
+    {
+      "id": "el-salvador",
+      "basic": 116,
+      "standard": 167,
+      "imagine": 39,
+      "solidarity": 76,
+      "appeal": 112
+    },
+    {
+      "id": "tunisia",
+      "basic": 117,
+      "standard": 173,
+      "imagine": 39,
+      "solidarity": 76,
+      "appeal": 111
+    }
+  ],
+  "status": "passed"
+}

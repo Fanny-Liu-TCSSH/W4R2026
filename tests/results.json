@@ -1,0 +1,171 @@
+{
+  "testedAt": "2026-12-03T12:22:06.512Z",
+  "browser": "Microsoft Edge / Playwright Chromium",
+  "base": "http://127.0.0.1:4173/",
+  "results": [
+    {
+      "name": "首頁六個故事、無額外個案與外部追蹤",
+      "status": "passed",
+      "ms": 108
+    },
+    {
+      "name": "暖身選三項、可取消與不計分",
+      "status": "passed",
+      "ms": 1950
+    },
+    {
+      "name": "主題篩選 All / Voice / Family / Choice",
+      "status": "passed",
+      "ms": 636
+    },
+    {
+      "name": "四階段、三閱讀模式、字義與理解回饋：mali",
+      "status": "passed",
+      "ms": 4487
+    },
+    {
+      "name": "四階段、三閱讀模式、字義與理解回饋：hong-kong",
+      "status": "passed",
+      "ms": 5898
+    },
+    {
+      "name": "四階段、三閱讀模式、字義與理解回饋：egypt",
+      "status": "passed",
+      "ms": 3959
+    },
+    {
+      "name": "四階段、三閱讀模式、字義與理解回饋：tanzania",
+      "status": "passed",
+      "ms": 6035
+    },
+    {
+      "name": "四階段、三閱讀模式、字義與理解回饋：el-salvador",
+      "status": "passed",
+      "ms": 4389
+    },
+    {
+      "name": "四階段、三閱讀模式、字義與理解回饋：tunisia",
+      "status": "passed",
+      "ms": 8966
+    },
+    {
+      "name": "探索紀錄重新整理後恢復並同步卡片、護照與地圖",
+      "status": "passed",
+      "ms": 1077
+    },
+    {
+      "name": "六個地圖標記可點選並連到相同故事",
+      "status": "passed",
+      "ms": 1960
+    },
+    {
+      "name": "地圖縮放、重設、拖曳、鍵盤選取",
+      "status": "passed",
+      "ms": 1143
+    },
+    {
+      "name": "護照生活連結、選擇人物與儲存",
+      "status": "passed",
+      "ms": 1629
+    },
+    {
+      "name": "坦尚尼亞聲援對象為家人；範例不填入草稿",
+      "status": "passed",
+      "ms": 700
+    },
+    {
+      "name": "六人聲援與請願信切換、官方訴求與馬利提醒",
+      "status": "passed",
+      "ms": 1720
+    },
+    {
+      "name": "即時字數、獨立草稿、自動儲存及重新整理恢復",
+      "status": "passed",
+      "ms": 2101
+    },
+    {
+      "name": "複製信件、TXT 下載及列印內容",
+      "status": "passed",
+      "ms": 2394
+    },
+    {
+      "name": "清除草稿需要確認，取消會保留內容",
+      "status": "passed",
+      "ms": 301
+    },
+    {
+      "name": "最後反思儲存、複製與列印",
+      "status": "passed",
+      "ms": 1550
+    },
+    {
+      "name": "全站語言與難度偏好保存",
+      "status": "passed",
+      "ms": 676
+    },
+    {
+      "name": "所有官方圖片、PDF、資料與本機連結可載入",
+      "status": "passed",
+      "ms": 7068
+    },
+    {
+      "name": "四種指定尺寸各主要路由無水平溢出，輸出桌面與手機截圖",
+      "status": "passed",
+      "ms": 18204
+    },
+    {
+      "name": "手機地圖標記觸控範圍與非洲標記互不遮擋",
+      "status": "passed",
+      "ms": 896
+    },
+    {
+      "name": "手機選單、難度偏好與鍵盤字彙操作",
+      "status": "passed",
+      "ms": 937
+    },
+    {
+      "name": "雙指 Pointer Events 可縮放地圖",
+      "status": "passed",
+      "ms": 461
+    },
+    {
+      "name": "請願類型與各自草稿重新整理後恢復",
+      "status": "passed",
+      "ms": 666
+    },
+    {
+      "name": "reduced-motion、圖片 alt 與可存取表單標籤",
+      "status": "passed",
+      "ms": 483
+    },
+    {
+      "name": "GitHub Pages repository subpath 可載入及互動",
+      "status": "passed",
+      "ms": 3648
+    },
+    {
+      "name": "清除全部進度確認與取消",
+      "status": "passed",
+      "ms": 490
+    },
+    {
+      "name": "影片使用已驗證 ID、隱私 iframe、外部備援、不自動播放",
+      "status": "passed",
+      "ms": 2241
+    },
+    {
+      "name": "無未處理的 JavaScript 錯誤與本機 404",
+      "status": "passed",
+      "ms": 33
+    }
+  ],
+  "passed": 31,
+  "failed": 0,
+  "errors": [],
+  "localErrors": [],
+  "limits": [
+    "YouTube iframe URL, metadata and privacy settings checked; successful playback depends on external player and school network.",
+    "Print content and print call tested; no physical printer job was sent.",
+    "Touch marker activation tested; pinch gestures use Pointer Events, with mouse drag and zoom buttons also tested."
+  ]
+}

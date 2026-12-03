@@ -1,0 +1,716 @@
+[
+  {
+    "id": "mali",
+    "name": "Rokiatou Doumbia",
+    "zhName": "羅基亞圖．敦比亞",
+    "country": "Mali",
+    "zhCountry": "馬利",
+    "theme": "voice",
+    "coords": [
+      -4,
+      17
+    ],
+    "role": "Business owner, activist and social media creator",
+    "zhRole": "企業家、行動者與社群媒體創作者",
+    "question": "What if a TikTok video could cost you your freedom?",
+    "zhQuestion": "如果一則抖音影片，就可能讓你失去自由？",
+    "imagine": "You post a video about food becoming too expensive. Your friends share similar worries, and you hope someone will listen. Now imagine being arrested for peacefully sharing that opinion. How would this change the way you speak online?",
+    "zhImagine": "你上傳影片，談到食物愈來愈貴。朋友也有同樣的困擾，你希望有人聽見。現在，想像自己只因和平表達意見就遭逮捕。你往後還會如何在網路上發聲？",
+    "basic": [
+      "Rokiatou Doumbia is a business owner and activist in Mali. She helps women start businesses and gives food to families in need. People also know her as Rose Poivron, or Pepper Rose.",
+      "On TikTok, she spoke about daily problems and rising food prices. In March 2023, she criticized living costs and the military authorities during a livestream. She was arrested and charged.",
+      "In August 2026, a court sentenced her to ten years: seven in prison and three suspended. The authorities used charges including defaming the state. Amnesty International says she should not be detained for expressing her views.",
+      "Amnesty calls for her immediate and unconditional release. Her story raises questions about freedom of expression online."
+    ],
+    "standard": [
+      "Rokiatou Doumbia is a business owner, activist and social media creator in Mali. Known as Rose Poivron, or Pepper Rose, she created a space where 175,000 TikTok followers could discuss everyday difficulties. She also founded an association to support women starting businesses and provided food to people in need.",
+      "In March 2023, she criticized rising living costs and Mali's military authorities during a TikTok livestream. She was arrested and faced four charges, including inciting rebellion and defaming the state.",
+      "In August 2026, she received a ten-year sentence for defaming the state and criminal conspiracy: seven years in prison, with three years suspended. Amnesty International considers her detention part of a wider crackdown on people who criticize the authorities. This is Amnesty's assessment, rather than a finding accepted by the government.",
+      "Amnesty calls for her immediate and unconditional release. Her case connects daily online expression with the right to discuss public issues without being arbitrarily detained. It also shows why the voices of women matter in public debate."
+    ],
+    "zh": [
+      "羅基亞圖是馬利的企業家、行動者與社群媒體創作者，暱稱「甜椒玫瑰」。她協助女性創業、提供食物給有需要的家庭，也讓抖音追蹤者討論生活困境與物價。",
+      "2023 年 3 月，她在抖音直播批評生活成本與軍方當局後遭逮捕，被控「煽動叛亂」等四項罪名。2026 年 8 月，她因「抹黑國家」與「刑事共謀」遭判十年，其中七年實際入監、三年緩刑。",
+      "國際特赦組織認為，她不應僅因表達意見就遭拘留，並將此案視為壓制異議的例子。組織呼籲立即無條件釋放她。這是組織的評估與訴求，與政府提出的指控應分別理解。"
+    ],
+    "timeline": [
+      [
+        "2023 年 3 月以前",
+        "支持女性創業與家庭，透過抖音討論生活困境。",
+        "Supported women, families and public discussion."
+      ],
+      [
+        "2023 年 3 月",
+        "直播批評生活成本與軍方後遭逮捕、起訴。",
+        "Arrested after a livestream criticizing living costs and military authorities."
+      ],
+      [
+        "2026 年 8 月",
+        "判刑十年：七年實際入監、三年緩刑。",
+        "Sentenced to ten years: seven in prison, three suspended."
+      ]
+    ],
+    "rights": [
+      9,
+      19
+    ],
+    "links": [
+      "和平表達意見不應成為任意拘留的理由。",
+      "網路討論生活物價也是表達意見的一種方式。"
+    ],
+    "vocab": [
+      "freedom",
+      "speak out",
+      "detention",
+      "community",
+      "sentence"
+    ],
+    "quiz": [
+      [
+        "What did Rokiatou discuss on TikTok?",
+        "她在抖音討論什麼？",
+        [
+          "Rising living costs",
+          "A sports result",
+          "A school trip"
+        ],
+        0,
+        "She discussed rising living costs and criticized military authorities.",
+        "她討論生活成本上漲，並批評軍方當局。"
+      ],
+      [
+        "Which right is most directly linked to sharing a peaceful opinion online?",
+        "和平在網路分享意見，最直接涉及哪項權利？",
+        [
+          "Freedom of expression",
+          "A guaranteed high income",
+          "The right to win an election"
+        ],
+        0,
+        "Article 19 protects opinion and expression.",
+        "第 19 條保障意見與表達自由。"
+      ]
+    ],
+    "respond": [
+      [
+        "What everyday issue would you want leaders to hear about?",
+        "你希望決策者聽見哪一項生活問題？"
+      ],
+      [
+        "Why should people be able to discuss food prices peacefully?",
+        "為什麼人們應能和平討論物價？"
+      ]
+    ],
+    "recipient": "Minister of Justice of Mali",
+    "greeting": "Dear Minister of Justice,",
+    "appeal": "immediately and unconditionally release Rokiatou Doumbia",
+    "support": "Her courage, women and families, shared food and community support.",
+    "zhSupport": "肯定她的勇氣、女性與家庭、食物分享和社區互助；可畫甜椒或共享餐食。",
+    "safety": "給馬利政府的請願信：使用空白、沒有組織 Logo 的信紙或明信片，避免提及國際特赦組織。優先考慮個人聲援信。",
+    "safetyEn": "For appeals to the Mali government, use plain paper or postcards without organization logos and avoid mentioning Amnesty International. Personal solidarity letters are recommended.",
+    "solidarity": "Dear Rokiatou,\n\nI am a high school student from Taiwan. I recently learned about your work for women and families. I admire your courage to speak about everyday problems. Your story made me think about how people in a community can help one another. I hope you can return to the people you care about soon. Please remember that you are not alone.\n\nWith hope and support,\nA student from Taiwan",
+    "appealFact": "Rokiatou Doumbia was arrested in March 2023 after criticizing rising living costs and the military authorities on TikTok. In August 2026, she received a ten-year sentence, including three suspended years.",
+    "portrait": "assets/portraits/mali.webp",
+    "poster": "assets/posters/mali.webp",
+    "pdf": "assets/documents/mali.pdf",
+    "sourceVersion": "2026 官方故事卡；2026-12-03 教學改寫核對。原卡未註明完整出版日期。",
+    "appealExample": "Dear Minister of Justice,\n\nI am writing to express my concern about Rokiatou Doumbia. Rokiatou Doumbia was arrested in March 2023 after criticizing rising living costs and the military authorities on TikTok. In August 2026, she received a ten-year sentence, including three suspended years. Everyone should be able to exercise human rights peacefully and have access to fair legal procedures. I respectfully urge you to immediately and unconditionally release Rokiatou Doumbia. Please take prompt action to protect these rights and respect the dignity of everyone affected. Thank you for your attention to this matter.\n\nYours sincerely,\nA student from Taiwan",
+    "officialUrl": "https://www.amnesty.tw/take-action/writeforrights/2026"
+  },
+  {
+    "id": "hong-kong",
+    "name": "Owen Chow",
+    "zhName": "鄒家成",
+    "country": "Hong Kong",
+    "zhCountry": "香港",
+    "theme": "voice",
+    "coords": [
+      114.17,
+      22.3
+    ],
+    "role": "Former nursing student and democracy activist",
+    "zhRole": "曾修讀護理、投入民主運動的青年",
+    "question": "What if standing up for your beliefs put your freedom at risk?",
+    "zhQuestion": "如果為自己的信念發聲，卻可能讓你失去自由？",
+    "imagine": "You care about how your community makes decisions. You join a peaceful public activity and share your ideas about a fairer future. Now imagine that taking part could lead to many years in prison. What questions would you ask?",
+    "zhImagine": "你關心社區如何做決定，參與和平公共活動，分享對公平未來的想法。現在，想像這樣的參與可能換來多年監禁。你會提出什麼問題？",
+    "basic": [
+      "Owen Chow is from Hong Kong. He once studied nursing and wanted to help people in need. He enjoys thinking about life, travelling and nature. He has also hoped to have a dog.",
+      "In 2020, he took part in unofficial primaries to become a candidate for the Legislative Council election. The authorities accused him and 46 others of conspiracy to commit subversion under the National Security Law.",
+      "He was arrested in 2021. By 2024, he had received more than twelve years in prison. The story card says he had spent at least three years in solitary confinement.",
+      "Amnesty International calls for his immediate and unconditional release and an end to criminalizing the peaceful exercise of human rights."
+    ],
+    "standard": [
+      "Owen Chow is a former nursing student from Hong Kong who wanted to serve disadvantaged people and build a fairer society. His friends describe him as adventurous and thoughtful. He practises Tibetan Buddhism, enjoys travel and nature, and has always wanted a dog.",
+      "In 2020, when he was 23, he participated in unofficial primaries to stand as a candidate in Legislative Council elections. The authorities accused him and 46 others of conspiracy to commit subversion under the National Security Law. These are the authorities' accusations; taking part in a political activity should be examined separately from those accusations.",
+      "Owen was arrested in 2021 and, by 2024, had been sentenced to more than twelve years in prison. According to the supplied story card, he had experienced at least three years of solitary confinement.",
+      "Amnesty International considers his case part of a wider crackdown on expression, peaceful assembly and political participation. It calls for his immediate and unconditional release and for the authorities to stop criminalizing the peaceful exercise of human rights."
+    ],
+    "zh": [
+      "鄒家成曾修讀護理，希望服務弱勢、建立更公平的社會。他修習藏傳佛教，朋友形容他熱愛冒險、富有哲思，也一直希望養狗。",
+      "2020 年，23 歲的他參與立法會選舉前的非官方「初選」。當局依《國家安全法》，指控他與另外 46 人「串謀顛覆國家政權」。他於 2021 年遭捕，至 2024 年已遭判超過十二年監禁。故事卡指出，他遭單獨監禁至少三年。",
+      "國際特赦組織將此案視為對表達自由、和平集會與政治參與的打壓，呼籲立即無條件釋放他，並停止將和平行使人權的行為入罪。"
+    ],
+    "timeline": [
+      [
+        "2020 年",
+        "參與非官方初選。",
+        "Participated in unofficial primaries."
+      ],
+      [
+        "2021 年",
+        "遭到逮捕。",
+        "Arrested."
+      ],
+      [
+        "2024 年",
+        "至此已遭判超過十二年監禁。",
+        "By this year, sentenced to more than twelve years."
+      ]
+    ],
+    "rights": [
+      19,
+      20,
+      21
+    ],
+    "links": [
+      "和平表達政治意見應受保障。",
+      "和平參與公共活動與組織受到保障。",
+      "參與公共事務與選舉涉及政治參與權。"
+    ],
+    "vocab": [
+      "freedom",
+      "peaceful",
+      "participation",
+      "sentence",
+      "solitary confinement"
+    ],
+    "quiz": [
+      [
+        "What did Owen take part in during 2020?",
+        "鄒家成在 2020 年參與什麼？",
+        [
+          "Unofficial primaries",
+          "An armed attack",
+          "A medical trial"
+        ],
+        0,
+        "He took part in unofficial primaries for Legislative Council elections.",
+        "他參與立法會選舉前的非官方初選。"
+      ],
+      [
+        "Which right connects most closely with taking part in government?",
+        "參與政府公共事務最直接涉及哪項權利？",
+        [
+          "Article 21: political participation",
+          "Only a right to travel",
+          "Only a right to buy things"
+        ],
+        0,
+        "Article 21 concerns participation in government.",
+        "第 21 條關於參與政府與公共事務。"
+      ]
+    ],
+    "respond": [
+      [
+        "How can students take part peacefully in decisions at school?",
+        "學生能如何和平參與校園決策？"
+      ],
+      [
+        "Why does a community need different opinions?",
+        "社群為何需要不同意見？"
+      ]
+    ],
+    "recipient": "Chief Executive of the Hong Kong Special Administrative Region",
+    "greeting": "Dear Chief Executive,",
+    "appeal": "immediately and unconditionally release Owen Chow and stop using the National Security Law to criminalize the peaceful exercise of human rights",
+    "support": "A thoughtful message, travel memories, natural scenery or dog pictures.",
+    "zhSupport": "分享哲學想法、旅行回憶、自然景色，或狗狗的照片。",
+    "solidarity": "Dear Owen,\n\nI am a high school student from Taiwan. I recently learned about your story. I admire your wish to help others and build a fairer society. I enjoy being in nature, and I would like to share a peaceful view with you. Your story reminded me to value the freedom to share my ideas. I hope you can enjoy travel and time with friends again. You are not alone.\n\nWith hope and support,\nA student from Taiwan",
+    "appealFact": "Owen Chow was arrested in 2021 after participating in unofficial primaries in 2020. By 2024, he had been sentenced to more than twelve years under the National Security Law.",
+    "portrait": "assets/portraits/hong-kong.webp",
+    "poster": "assets/posters/hong-kong.webp",
+    "pdf": "assets/documents/hong-kong.pdf",
+    "sourceVersion": "2026 官方故事卡；2026-12-03 教學改寫核對。原卡未註明完整出版日期。",
+    "appealExample": "Dear Chief Executive,\n\nI am writing to express my concern about Owen Chow. Owen Chow was arrested in 2021 after participating in unofficial primaries in 2020. By 2024, he had been sentenced to more than twelve years under the National Security Law. Everyone should be able to exercise human rights peacefully and have access to fair legal procedures. I respectfully urge you to immediately and unconditionally release Owen Chow and stop using the National Security Law to criminalize the peaceful exercise of human rights. Please take prompt action to protect these rights and respect the dignity of everyone affected. Thank you for your attention to this matter.\n\nYours sincerely,\nA student from Taiwan",
+    "officialUrl": "https://www.amnesty.tw/take-action/writeforrights/2026"
+  },
+  {
+    "id": "egypt",
+    "name": "Marwa Arafa",
+    "zhName": "瑪爾瓦．阿拉法",
+    "country": "Egypt",
+    "zhCountry": "埃及",
+    "theme": "family",
+    "coords": [
+      30,
+      27
+    ],
+    "role": "Human rights activist, translator and mother",
+    "zhRole": "人權行動者、譯者與母親",
+    "question": "What if you couldn't see your mother for six years?",
+    "zhQuestion": "如果你有六年無法見到媽媽？",
+    "imagine": "Think about someone who has cared for you as you grow up. Now imagine six years of growing up without that person beside you. Important days pass, but you cannot share them together. What would you miss about ordinary family life?",
+    "zhImagine": "想想陪伴你長大的人。現在，想像六年的成長過程裡，這個人一直無法在你身旁。重要的日子一一過去，卻不能共同度過。你會最想念哪些平凡的家庭時光？",
+    "basic": [
+      "Marwa Arafa is an Egyptian activist, translator and mother. She helped detained children and their families. She also helped families pay for visits to people in detention.",
+      "In April 2020, security forces took her away. She disappeared for two weeks. Her daughter was only two when Marwa was arrested. The 2026 story card describes a daughter growing up without her mother.",
+      "The authorities brought terrorism-related charges against Marwa. Amnesty International says these charges have no basis and that her trial is unfair. Her health has also become worse in prison.",
+      "Amnesty calls for her immediate and unconditional release and for all charges to be dropped. Helping families peacefully should not cost someone their freedom."
+    ],
+    "standard": [
+      "Marwa Arafa is an Egyptian human rights activist, translator and mother. She supported families of people detained for political reasons, spoke about abuses against children, and helped families cover the cost of prison visits. These were peaceful activities intended to support others.",
+      "In April 2020, security forces raided a friend's home where she was staying. She was forcibly disappeared for two weeks before the authorities brought terrorism-related charges against her. Her daughter was two when Marwa was arrested. The supplied 2026 story card describes their separation lasting more than six years.",
+      "Amnesty International considers the charges unfounded and the trial unfair. The charges could lead to life imprisonment; this is a possible outcome, not a sentence already imposed in the source. Her health has seriously worsened, and she has lacked adequate medical care in prison.",
+      "Amnesty calls for her immediate and unconditional release and the dropping of all charges. Her story shows how detention affects both the person detained and family members waiting at home."
+    ],
+    "zh": [
+      "瑪爾瓦是埃及人權行動者、譯者與母親。她陪伴因政治原因遭拘留者的家屬、關心遭拘留兒童，也協助家庭支付探監費用。",
+      "2020 年 4 月，她在借住的朋友家遭安全部隊帶走，並遭強迫失蹤兩週。她被逮捕時，女兒才兩歲；2026 年故事卡記載，母女已分離超過六年。",
+      "當局提出恐怖主義相關指控；國際特赦組織認為指控毫無根據、審判不公。她面臨可能導致終身監禁的指控，這不代表已被判終身監禁。她在獄中健康惡化，缺乏適當醫療。組織呼籲立即無條件釋放她並撤銷所有指控。"
+    ],
+    "timeline": [
+      [
+        "2020 年 4 月",
+        "遭安全部隊帶走。",
+        "Taken away by security forces."
+      ],
+      [
+        "其後兩週",
+        "遭強迫失蹤，其後面臨恐怖主義相關指控。",
+        "Forcibly disappeared for two weeks, then faced terrorism-related charges."
+      ],
+      [
+        "2026 故事卡",
+        "拘留已超過六年，面臨不公平審判；並非已判終身監禁。",
+        "Detained for over six years and facing an unfair trial; no life sentence reported."
+      ]
+    ],
+    "rights": [
+      9,
+      10
+    ],
+    "links": [
+      "組織認為，她僅因和平人權工作而遭任意拘留。",
+      "當局有責任提供公平的審判程序。"
+    ],
+    "vocab": [
+      "detention",
+      "human rights",
+      "fair trial",
+      "charges",
+      "release"
+    ],
+    "quiz": [
+      [
+        "What peaceful work did Marwa do?",
+        "瑪爾瓦從事哪些和平工作？",
+        [
+          "Helping detained children and families",
+          "Leading an armed group",
+          "Running a sports event"
+        ],
+        0,
+        "She helped detained children and their families.",
+        "她協助遭拘留兒童及其家庭。"
+      ],
+      [
+        "Does an accusation prove guilt?",
+        "受到指控，就等於已證明有罪嗎？",
+        [
+          "No; a fair trial is needed",
+          "Yes, always",
+          "Only for adults"
+        ],
+        0,
+        "Charges are accusations. A fair hearing and the presumption of innocence matter.",
+        "指控是當局提出的主張，不能取代公平審判與無罪推定。"
+      ]
+    ],
+    "respond": [
+      [
+        "Which ordinary family moment matters to you?",
+        "哪一個平凡的家庭時刻對你很重要？"
+      ],
+      [
+        "How can detention affect people who are not detained?",
+        "拘留會如何影響沒有被拘留的家人？"
+      ]
+    ],
+    "recipient": "President of Egypt",
+    "greeting": "Your Excellency,",
+    "appeal": "immediately and unconditionally release Marwa Arafa and drop all charges against her",
+    "support": "Family reunion, a mother and daughter, hope and companionship.",
+    "zhSupport": "傳遞希望與陪伴，可畫想像中的母女、祖孫團聚；請清楚知道這是希望，並非已發生的事件。",
+    "solidarity": "Dear Marwa,\n\nI am a high school student from Taiwan. I recently learned about your work for children and families. Your kindness deeply touched me. Your story made me think about the everyday moments I share with my family. I hope that you, your daughter and your mother can be together again soon. Please remember that people far away are thinking of you and supporting you.\n\nWith hope and support,\nA student from Taiwan",
+    "appealFact": "Marwa Arafa has been detained since April 2020 following her peaceful work supporting detained children and families. She faces terrorism-related charges which Amnesty International considers unfounded, and an unfair trial.",
+    "portrait": "assets/portraits/egypt.webp",
+    "poster": "assets/posters/egypt.webp",
+    "pdf": "assets/documents/egypt.pdf",
+    "sourceVersion": "2026 官方故事卡；2026-12-03 教學改寫核對。原卡未註明完整出版日期。",
+    "appealExample": "Your Excellency,\n\nI am writing to express my concern about Marwa Arafa. Marwa Arafa has been detained since April 2020 following her peaceful work supporting detained children and families. She faces terrorism-related charges which Amnesty International considers unfounded, and an unfair trial. Everyone should be able to exercise human rights peacefully and have access to fair legal procedures. I respectfully urge you to immediately and unconditionally release Marwa Arafa and drop all charges against her. Please take prompt action to protect these rights and respect the dignity of everyone affected. Thank you for your attention to this matter.\n\nYours sincerely,\nA student from Taiwan",
+    "officialUrl": "https://www.amnesty.tw/take-action/writeforrights/2026"
+  },
+  {
+    "id": "tanzania",
+    "name": "Humphrey Polepole",
+    "zhName": "亨佛萊．波勒波勒",
+    "country": "Tanzania",
+    "zhCountry": "坦尚尼亞",
+    "theme": "family",
+    "coords": [
+      35,
+      -6
+    ],
+    "role": "Former diplomat and government critic",
+    "zhRole": "前外交官與政府評論家",
+    "question": "What if someone you loved disappeared without a trace?",
+    "zhQuestion": "如果你愛的人突然消失，沒有人告訴你他在哪裡？",
+    "imagine": "Someone you love does not come home. You call and send messages, but there is no reply. No one tells your family where that person is or whether they are safe. What would your family need to know first?",
+    "zhImagine": "你愛的人沒有回家。你打電話、傳訊息，卻沒有回覆。沒有人告訴家人，對方在哪裡、是否平安。你的家人最迫切需要知道什麼？",
+    "basic": [
+      "Humphrey Polepole is a former diplomat in Tanzania. He criticized government actions and cared about his community. He visited orphanages and held talks for young people. He also cared for his elderly mother and had a dog called Fighter.",
+      "On 6 October 2025, unidentified state security agents took him from his home in Dar es Salaam. Since then, his family and friends have not been able to contact him.",
+      "The 2026 story card says his fate and whereabouts remain unknown. Amnesty International describes this as enforced disappearance, not an ordinary prison case.",
+      "Amnesty calls on the authorities to reveal what happened and where he is. If detained, he should be released unless charged with a recognized criminal offence."
+    ],
+    "standard": [
+      "Humphrey Polepole is a former diplomat and government critic from Tanzania. He spoke against restrictions on civic space, human rights abuses and attacks on political opponents. He was active in community life, visited orphanages, and organized political talks for young people. His elderly mother and his dog Fighter are among those who miss him.",
+      "On 6 October 2025, unidentified state security agents abducted him from his home in Dar es Salaam. His family found evidence of a violent intrusion. Since then, relatives and friends have been unable to contact him or establish his fate and whereabouts.",
+      "Amnesty International describes his case as enforced disappearance and believes he appears to have been targeted for peaceful criticism. The supplied source does not establish that he is held in a known prison or report that he has returned home.",
+      "Amnesty calls for the authorities to disclose his fate and whereabouts immediately. If he is detained, they should release him unless he is charged with a recognized criminal offence. Solidarity letters are addressed to his family."
+    ],
+    "zh": [
+      "亨佛萊是坦尚尼亞前外交官與政府評論家。他批評公民空間受到限制與人權遭侵害，也投入社區、拜訪孤兒院，為青年辦講座。他照顧年邁母親，家人和愛犬 Fighter 都很想念他。",
+      "2025 年 10 月 6 日，他在三蘭港住家遭身分不明的國家安全人員綁架，此後親友無法與他聯繫。依 2026 官方故事卡，他的命運與下落仍不明。",
+      "國際特赦組織將此案描述為強迫失蹤，認為他似乎因和平批評政府而遭針對。組織要求立即公開他的命運與下落；若遭拘留，除非依法律承認的刑事罪名起訴，否則應立即釋放。聲援信應寫給他的家人。"
+    ],
+    "timeline": [
+      [
+        "2025 年 10 月 6 日",
+        "在三蘭港住家遭綁架。",
+        "Abducted from his home in Dar es Salaam."
+      ],
+      [
+        "自當日起",
+        "親友無法取得聯繫，持續尋求真相。",
+        "Family and friends have been unable to contact him."
+      ],
+      [
+        "2026 故事卡",
+        "命運與下落仍不明；要求當局立即公開。",
+        "Fate and whereabouts remain unknown; disclosure is demanded."
+      ]
+    ],
+    "rights": [
+      3,
+      9,
+      19
+    ],
+    "links": [
+      "強迫失蹤危及生命、自由與人身安全。",
+      "拘留不得任意或被秘密隱瞞。",
+      "和平批評政府與表達自由有關。"
+    ],
+    "vocab": [
+      "disappear",
+      "whereabouts",
+      "detention",
+      "peaceful",
+      "community"
+    ],
+    "quiz": [
+      [
+        "What does the source say about Humphrey?",
+        "來源如何描述亨佛萊的情況？",
+        [
+          "His fate and whereabouts are unknown",
+          "He returned home safely",
+          "He is in a confirmed named prison"
+        ],
+        0,
+        "The official card describes enforced disappearance; his location is unknown.",
+        "故事卡描述強迫失蹤，並未確認關押地點。"
+      ],
+      [
+        "What is the first official demand?",
+        "官方最優先要求什麼？",
+        [
+          "Disclose his fate and whereabouts",
+          "Announce a school result",
+          "Stop all public discussion"
+        ],
+        0,
+        "Authorities should immediately disclose his fate and whereabouts.",
+        "要求當局立即公開他的命運與下落。"
+      ]
+    ],
+    "respond": [
+      [
+        "Why is knowing the truth important to a family?",
+        "家人知道真相，為什麼很重要？"
+      ],
+      [
+        "How can we support someone waiting for news?",
+        "我們可以如何陪伴等待消息的人？"
+      ]
+    ],
+    "recipient": "President of Tanzania",
+    "greeting": "Dear President,",
+    "appeal": "immediately disclose Humphrey Polepole’s fate and whereabouts and, if detained, ensure his immediate release unless charged with a recognized criminal offence",
+    "support": "Write to his family: care, truth, hope and his safe return.",
+    "zhSupport": "寫給亨佛萊的家人：表達關懷、支持尋求真相，盼望他平安回家。",
+    "safety": "聲援收信人是亨佛萊的家人。依來源，他的命運與下落不明，請勿寫成已知監獄中的一般監禁個案。",
+    "safetyEn": "Address solidarity letters to Humphrey’s family. His fate and whereabouts are unknown; do not describe a confirmed prison location.",
+    "solidarity": "Dear Humphrey's family,\n\nI am a high school student from Taiwan. I recently learned about Humphrey and his work in the community. I am thinking of your family as you wait for news. Everyone should know where their loved ones are and whether they are safe. I support your search for the truth and hope Humphrey can return home safely. Please remember that you are not alone.\n\nWith hope and support,\nA student from Taiwan",
+    "appealFact": "Humphrey Polepole has been forcibly disappeared since 6 October 2025, after being abducted from his home in Dar es Salaam. His family has been unable to contact him, and his fate and whereabouts remain unknown.",
+    "portrait": "assets/portraits/tanzania.webp",
+    "poster": "assets/posters/tanzania.webp",
+    "pdf": "assets/documents/tanzania.pdf",
+    "sourceVersion": "2026 官方故事卡；2026-12-03 教學改寫核對。原卡未註明完整出版日期。",
+    "appealExample": "Dear President,\n\nI am writing to express my concern about Humphrey Polepole. Humphrey Polepole has been forcibly disappeared since 6 October 2025, after being abducted from his home in Dar es Salaam. His family has been unable to contact him, and his fate and whereabouts remain unknown. Everyone should be able to exercise human rights peacefully and have access to fair legal procedures. I respectfully urge you to immediately disclose Humphrey Polepole’s fate and whereabouts and, if detained, ensure his immediate release unless charged with a recognized criminal offence. Please take prompt action to protect these rights and respect the dignity of everyone affected. Thank you for your attention to this matter.\n\nYours sincerely,\nA student from Taiwan",
+    "officialUrl": "https://www.amnesty.tw/take-action/writeforrights/2026"
+  },
+  {
+    "id": "el-salvador",
+    "name": "Ruth López",
+    "zhName": "露絲．洛佩茲",
+    "country": "El Salvador",
+    "zhCountry": "薩爾瓦多",
+    "theme": "choice",
+    "coords": [
+      -88.9,
+      13.7
+    ],
+    "role": "Lawyer and human rights defender",
+    "zhRole": "律師與人權捍衛者",
+    "question": "What if speaking out against corruption cost you your freedom?",
+    "zhQuestion": "如果揭露不公與貪汙，卻讓你失去自由？",
+    "imagine": "You discover that people in power are treating others unfairly. You choose to speak peacefully and ask them to explain their actions. Now imagine losing your freedom for raising these questions. Why might someone still decide to speak out?",
+    "zhImagine": "你發現有權力的人不公平對待他人。你選擇和平發聲，要求他們說明。現在，想像自己因提出這些問題失去自由。人們為什麼仍可能選擇發聲？",
+    "basic": [
+      "Ruth López is a lawyer and human rights defender in El Salvador. She teaches and supports young lawyers and activists. In her free time, she enjoys reading and looking after her orchids.",
+      "For years, she spoke out against corruption and human rights abuses. In May 2025, she was arrested at home. Her family did not know where she was for forty hours.",
+      "The 2026 story card says she remains in detention. She cannot regularly meet her family or lawyers and has not received a fair trial. Amnesty International calls her a prisoner of conscience, detained for peaceful human rights work.",
+      "Amnesty calls for her immediate and unconditional release and for all charges against her to be dropped."
+    ],
+    "standard": [
+      "Ruth López is a lawyer and human rights defender in El Salvador, known for her commitment to justice and accountability. She teaches and mentors young lawyers and activists. Away from work, she enjoys reading and caring for her orchid garden.",
+      "For years, she publicly criticized corruption and human rights abuses. El Salvador has been under a state of emergency since 2022. Amnesty International describes increasing pressure on critics and weakening legal protections during this period.",
+      "In May 2025, Ruth was arrested at her home. For forty hours, her family did not know her whereabouts. According to the supplied 2026 story card, she remains in pretrial detention without a fair trial or regular access to her family and lawyers. The source does not report a final conviction.",
+      "Amnesty has declared her a prisoner of conscience, meaning it considers her detained solely for peacefully exercising her human rights. It calls for her immediate and unconditional release and the dropping of all charges. Her case raises questions about holding powerful people accountable."
+    ],
+    "zh": [
+      "露絲是薩爾瓦多律師與人權捍衛者，重視正義和究責，也指導年輕律師與行動者。她喜歡閱讀、照顧蘭花。",
+      "她多年來公開譴責貪汙與人權侵害。2025 年 5 月，她在家中遭逮捕，家人曾有四十小時不知道她的下落。2026 故事卡指出，她仍遭審前拘留，未獲公平審判，無法定期與家人或律師會面；來源未報導最終定罪。",
+      "國際特赦組織認定她為良心犯，認為她僅因和平行使人權就遭拘留，呼籲立即無條件釋放她並撤銷所有指控。"
+    ],
+    "timeline": [
+      [
+        "2022 年起",
+        "薩爾瓦多持續處於緊急狀態，作為案件背景。",
+        "A continuing state of emergency forms the case background."
+      ],
+      [
+        "2025 年 5 月",
+        "在家遭捕；家人四十小時不知下落。",
+        "Arrested at home; family unaware of her location for forty hours."
+      ],
+      [
+        "2026 故事卡",
+        "仍在審前拘留，缺乏公平審判及定期接觸家人、律師的機會。",
+        "Still in pretrial detention without a fair trial or regular family and lawyer access."
+      ]
+    ],
+    "rights": [
+      9,
+      10,
+      19
+    ],
+    "links": [
+      "不應因和平人權工作而遭任意拘留。",
+      "審前拘留仍須保障公平審判。",
+      "揭露貪汙與討論公共問題涉及表達自由。"
+    ],
+    "vocab": [
+      "corruption",
+      "justice",
+      "fair trial",
+      "charges",
+      "speak out"
+    ],
+    "quiz": [
+      [
+        "What does Ruth enjoy outside work?",
+        "露絲工作之餘喜歡什麼？",
+        [
+          "Reading and caring for orchids",
+          "Professional racing",
+          "Collecting weapons"
+        ],
+        0,
+        "The story card mentions books and her orchid garden.",
+        "故事卡提到她喜歡閱讀與照顧蘭花。"
+      ],
+      [
+        "Why does the right to a fair trial matter?",
+        "公平審判為什麼重要？",
+        [
+          "An accusation alone does not prove guilt",
+          "All critics should be jailed",
+          "Lawyers are never needed"
+        ],
+        0,
+        "Fair procedures protect everyone, including people who criticize authorities.",
+        "公平程序保障每個人，也包括批評政府的人。"
+      ]
+    ],
+    "respond": [
+      [
+        "Why should powerful people explain their actions?",
+        "掌權者為何應說明自己的行為？"
+      ],
+      [
+        "How can people ask difficult questions respectfully?",
+        "人們能如何有禮地提出難以回答的問題？"
+      ]
+    ],
+    "recipient": "Attorney General of El Salvador",
+    "greeting": "Dear Attorney General,",
+    "appeal": "immediately and unconditionally release Ruth López and drop all charges against her",
+    "support": "Justice, courage, orchid drawings and a favourite book.",
+    "zhSupport": "肯定正義與勇氣；附上蘭花畫作，或分享喜歡的書。",
+    "solidarity": "Dear Ruth,\n\nI am a high school student from Taiwan. I recently learned about your work for justice and your love of books and orchids. I admire your courage to speak out for others. Your story made me think about fairness in my own community. I hope you can return to your family, your books and your garden soon. Please remember that people around the world support you.\n\nWith hope and support,\nA student from Taiwan",
+    "appealFact": "Ruth López, a lawyer and human rights defender, was arrested at her home in May 2025 and remains in pretrial detention. She has lacked a fair trial and regular access to her family and lawyers.",
+    "portrait": "assets/portraits/el-salvador.webp",
+    "poster": "assets/posters/el-salvador.webp",
+    "pdf": "assets/documents/el-salvador.pdf",
+    "sourceVersion": "2026 官方故事卡；2026-12-03 教學改寫核對。原卡未註明完整出版日期。",
+    "appealExample": "Dear Attorney General,\n\nI am writing to express my concern about Ruth López. Ruth López, a lawyer and human rights defender, was arrested at her home in May 2025 and remains in pretrial detention. She has lacked a fair trial and regular access to her family and lawyers. Everyone should be able to exercise human rights peacefully and have access to fair legal procedures. I respectfully urge you to immediately and unconditionally release Ruth López and drop all charges against her. Please take prompt action to protect these rights and respect the dignity of everyone affected. Thank you for your attention to this matter.\n\nYours sincerely,\nA student from Taiwan",
+    "officialUrl": "https://www.amnesty.tw/take-action/writeforrights/2026"
+  },
+  {
+    "id": "tunisia",
+    "name": "Ayachi Hammami",
+    "zhName": "阿亞齊．哈瑪米",
+    "country": "Tunisia",
+    "zhCountry": "突尼西亞",
+    "theme": "choice",
+    "coords": [
+      9.5,
+      34
+    ],
+    "role": "Human rights lawyer, husband, father and grandfather",
+    "zhRole": "人權律師、丈夫、父親與祖父",
+    "question": "What if defending someone else's rights meant losing your own freedom?",
+    "zhQuestion": "如果捍衛他人的權利，卻讓自己失去自由？",
+    "imagine": "A friend is treated unfairly, and you help them explain what happened. You believe everyone deserves someone who will speak for them. Now imagine being punished for offering that help. Who would stand beside people if helping became dangerous?",
+    "zhImagine": "朋友受到不公平對待，你協助他說明事情。你相信，每個人都值得有人為自己發聲。現在，想像你因為提供協助而受罰。如果幫忙成為危險的事，誰還能陪在人們身旁？",
+    "basic": [
+      "Ayachi Hammami is a human rights lawyer in Tunisia. He is also a husband, father and grandfather. He enjoys astronomy, classical music and walks with his dog Arya.",
+      "For many years, he defended people treated unfairly. He also criticized political repression and defended lawyers, judges and journalists. Later, he faced terrorism-related charges in a case where he had worked as a defence lawyer.",
+      "In April 2025, he received eight years in prison after a very short trial. In November, the sentence became five years. He was imprisoned on 2 December 2025.",
+      "Amnesty International says his trial was unfair. It calls for his immediate and unconditional release, the cancellation of the conviction and sentence, and an end to silencing peaceful critics."
+    ],
+    "standard": [
+      "Ayachi Hammami is a Tunisian human rights lawyer who has spent decades defending people facing injustice. He is also a husband, father and grandfather. Friends describe his youthful spirit and his love of astronomy, classical music and walking his dog Arya.",
+      "Since President Kais Saied's 2021 power grab, Ayachi has criticized growing political repression. He defended lawyers, judges, journalists and others targeted for peaceful dissent. After working as a defence lawyer in the so-called conspiracy case, he faced terrorism-related charges in that same case.",
+      "In April 2025, a trial lasting only minutes resulted in an eight-year prison sentence. An appeal court reduced it to five years in November. The appeal-letter section of the supplied story card gives 2 December 2025 as his arrest date to begin serving the sentence. He later protested arbitrary detention through a 45-day hunger strike.",
+      "Amnesty International considers the trial unfair and the charges politically motivated. It calls for his immediate and unconditional release, the quashing of his conviction and sentence, and an end to the misuse of criminal justice against peaceful critics."
+    ],
+    "zh": [
+      "阿亞齊是突尼西亞人權律師，也是丈夫、父親與祖父。他熱愛天文學、古典音樂，喜歡和愛犬 Arya 散步，長年為不公義的受害者辯護。",
+      "2021 年以來，他批評政治壓迫，並為受針對的律師、法官、記者等辯護。他曾在「共謀案」擔任辯護律師，後來也在同案被控恐怖主義相關罪行。",
+      "2025 年 4 月，經僅數分鐘的審判後遭判八年；11 月減為五年。故事卡請願信欄明載，他於 12 月 2 日遭捕入獄，之後曾絕食四十五天抗議任意拘留。",
+      "國際特赦組織認為審判不公、指控出於政治動機，呼籲立即無條件釋放他、撤銷不公判決與刑罰，停止濫用司法打壓和平批評者。"
+    ],
+    "timeline": [
+      [
+        "2021 年起",
+        "批評政治壓迫，為和平異議者辯護。",
+        "Criticized repression and defended peaceful critics."
+      ],
+      [
+        "2025 年 4 月",
+        "經短暫審判，判刑八年。",
+        "Sentenced to eight years after a very short trial."
+      ],
+      [
+        "2025 年 11 月",
+        "上訴後刑期減為五年。",
+        "Sentence reduced on appeal to five years."
+      ],
+      [
+        "2025 年 12 月 2 日",
+        "依故事卡請願信欄，遭捕入獄開始服刑。",
+        "Arrested to serve the sentence, per the appeal section."
+      ]
+    ],
+    "rights": [
+      9,
+      10,
+      19
+    ],
+    "links": [
+      "組織認為，其律師工作不應成為任意拘留的理由。",
+      "短暫、不公的審判涉及公平審判權。",
+      "和平批評政府也受表達自由保障。"
+    ],
+    "vocab": [
+      "justice",
+      "fair trial",
+      "sentence",
+      "human rights",
+      "release"
+    ],
+    "quiz": [
+      [
+        "What is Ayachi’s profession?",
+        "阿亞齊的職業是什麼？",
+        [
+          "Human rights lawyer",
+          "Astronaut",
+          "Military commander"
+        ],
+        0,
+        "He is a human rights lawyer; astronomy is an interest.",
+        "他是人權律師；天文學是他的興趣。"
+      ],
+      [
+        "Why protect lawyers who defend unpopular people?",
+        "為何要保障為不受歡迎者辯護的律師？",
+        [
+          "Everyone needs access to a fair hearing",
+          "Lawyers decide guilt alone",
+          "Rights depend on popularity"
+        ],
+        0,
+        "A fair trial requires meaningful access to legal defence.",
+        "公平審判需要實質的法律辯護機會。"
+      ]
+    ],
+    "respond": [
+      [
+        "Why do people need someone to defend their rights?",
+        "人們為何需要有人捍衛自己的權利？"
+      ],
+      [
+        "Would fairness still matter if you disagreed with the person? Why?",
+        "即使不同意對方，公平仍重要嗎？為什麼？"
+      ]
+    ],
+    "recipient": "President of Tunisia",
+    "greeting": "Your Excellency,",
+    "appeal": "immediately and unconditionally release Ayachi Hammami, quash his unjust conviction and sentence, and end the misuse of criminal justice against peaceful critics",
+    "support": "Stars, astronomy, his dog Arya, classical music, books and family.",
+    "zhSupport": "可畫星空、愛犬 Arya，分享古典音樂、書籍與家庭陪伴；官方建議法語或阿拉伯語書籍。",
+    "solidarity": "Dear Ayachi,\n\nI am a high school student from Taiwan. I recently learned about your work as a human rights lawyer. I admire your courage to defend others. I also learned that you enjoy stars, music and walks with Arya. Your story made me think about why everyone needs fair treatment. I hope you can enjoy these simple moments with your family again soon. You are not alone.\n\nWith hope and support,\nA student from Taiwan",
+    "appealFact": "Ayachi Hammami was arrested on 2 December 2025 to serve a five-year sentence in the so-called conspiracy case. Amnesty International considers his trial unfair and the charges politically motivated.",
+    "portrait": "assets/portraits/tunisia.webp",
+    "poster": "assets/posters/tunisia.webp",
+    "pdf": "assets/documents/tunisia.pdf",
+    "sourceVersion": "2026 官方故事卡；2026-12-03 教學改寫核對。原卡未註明完整出版日期。",
+    "appealExample": "Your Excellency,\n\nI am writing to express my concern about Ayachi Hammami. Ayachi Hammami was arrested on 2 December 2025 to serve a five-year sentence in the so-called conspiracy case. Amnesty International considers his trial unfair and the charges politically motivated. Everyone should be able to exercise human rights peacefully and have access to fair legal procedures. I respectfully urge you to immediately and unconditionally release Ayachi Hammami, quash his unjust conviction and sentence, and end the misuse of criminal justice against peaceful critics. Please take prompt action to protect these rights and respect the dignity of everyone affected. Thank you for your attention to this matter.\n\nYours sincerely,\nA student from Taiwan",
+    "officialUrl": "https://www.amnesty.tw/take-action/writeforrights/2026"
+  }
+]

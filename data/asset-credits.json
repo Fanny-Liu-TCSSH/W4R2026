@@ -1,0 +1,115 @@
+[
+  {
+    "id": "mali",
+    "portrait": "assets/portraits/mali.webp",
+    "poster": "assets/posters/mali.webp",
+    "source": "馬利_羅基亞圖．敦比亞_故事卡.pdf",
+    "documentId": "AFR 37/1070/2026",
+    "portraitCopyright": "© Private",
+    "posterCopyright": "© Amnesty International Taiwan; portrait and third-party scenario credits are retained on the complete cover. See original PDF.",
+    "use": "Official portrait and full story-card cover for classroom education; no identity modification.",
+    "publicUseStatus": "Teacher must confirm public web reproduction permission before deployment.",
+    "reviewedAt": "2026-12-03",
+    "contextPhotoCopyright": [
+      "© John Images/Getty",
+      "© Getty/Thomas Brissiaud"
+    ]
+  },
+  {
+    "id": "hong-kong",
+    "portrait": "assets/portraits/hong-kong.webp",
+    "poster": "assets/posters/hong-kong.webp",
+    "source": "香港_鄒家成_故事卡.pdf",
+    "documentId": "ASA 17/1068/2026",
+    "portraitCopyright": "© Private",
+    "posterCopyright": "© Amnesty International Taiwan; portrait and third-party scenario credits are retained on the complete cover. See original PDF.",
+    "use": "Official portrait and full story-card cover for classroom education; no identity modification.",
+    "publicUseStatus": "Teacher must confirm public web reproduction permission before deployment.",
+    "reviewedAt": "2026-12-03",
+    "contextPhotoCopyright": [
+      "© Amnesty International (Photo: Nicole Millar)"
+    ]
+  },
+  {
+    "id": "egypt",
+    "portrait": "assets/portraits/egypt.webp",
+    "poster": "assets/posters/egypt.webp",
+    "source": "埃及_瑪爾瓦．阿拉法_故事卡.pdf",
+    "documentId": "MDE 12/1066/2026",
+    "portraitCopyright": "© Private",
+    "posterCopyright": "© Amnesty International Taiwan; portrait and third-party scenario credits are retained on the complete cover. See original PDF.",
+    "use": "Official portrait and full story-card cover for classroom education; no identity modification.",
+    "publicUseStatus": "Teacher must confirm public web reproduction permission before deployment.",
+    "reviewedAt": "2026-12-03",
+    "contextPhotoCopyright": [
+      "© Pexels/Marius Mann",
+      "© Pexels/Photobymau",
+      "© Pexels/Harun"
+    ]
+  },
+  {
+    "id": "tanzania",
+    "portrait": "assets/portraits/tanzania.webp",
+    "poster": "assets/posters/tanzania.webp",
+    "source": "坦尚尼亞_亨佛萊．波勒波勒_故事卡.pdf",
+    "documentId": "AFR 56/1062/2026",
+    "portraitCopyright": "© Private",
+    "posterCopyright": "© Amnesty International Taiwan; portrait and third-party scenario credits are retained on the complete cover. See original PDF.",
+    "use": "Official portrait and full story-card cover for classroom education; no identity modification.",
+    "publicUseStatus": "Teacher must confirm public web reproduction permission before deployment.",
+    "reviewedAt": "2026-12-03",
+    "contextPhotoCopyright": [
+      "© Pexels/Rob Zohrab",
+      "© Pexels/Droneafrica",
+      "© Pexels/Alex Lewis"
+    ]
+  },
+  {
+    "id": "el-salvador",
+    "portrait": "assets/portraits/el-salvador.webp",
+    "poster": "assets/posters/el-salvador.webp",
+    "source": "薩爾瓦多_露絲．洛佩茲_故事卡.pdf",
+    "documentId": "AMR 29/1072/2026",
+    "portraitCopyright": "© CRISTOSAL",
+    "posterCopyright": "© Amnesty International Taiwan; portrait and third-party scenario credits are retained on the complete cover. See original PDF.",
+    "use": "Official portrait and full story-card cover for classroom education; no identity modification.",
+    "publicUseStatus": "Teacher must confirm public web reproduction permission before deployment.",
+    "reviewedAt": "2026-12-03",
+    "contextPhotoCopyright": [
+      "© Pexels/Diego Lopez",
+      "© CRISTOSAL"
+    ]
+  },
+  {
+    "id": "tunisia",
+    "portrait": "assets/portraits/tunisia.webp",
+    "poster": "assets/posters/tunisia.webp",
+    "source": "突尼西亞_阿亞齊．哈瑪米_故事卡.pdf",
+    "documentId": "MDE 30/1048/2026",
+    "portraitCopyright": "© Private",
+    "posterCopyright": "© Amnesty International Taiwan; portrait and third-party scenario credits are retained on the complete cover. See original PDF.",
+    "use": "Official portrait and full story-card cover for classroom education; no identity modification.",
+    "publicUseStatus": "Teacher must confirm public web reproduction permission before deployment.",
+    "reviewedAt": "2026-12-03",
+    "contextPhotoCopyright": [
+      "© Nawaat.org",
+      "© Private"
+    ]
+  },
+  {
+    "id": "letter-still-life",
+    "path": "assets/illustrations/letter-still-life.webp",
+    "source": "OpenAI built-in image_gen",
+    "type": "AI-generated illustrative still life; not a real event photograph",
+    "copyright": "Generated for this teaching project",
+    "reviewedAt": "2026-12-03"
+  },
+  {
+    "id": "world-land",
+    "path": "data/world-map.json",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_land.geojson",
+    "copyright": "Public domain — Natural Earth",
+    "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+    "use": "Local interactive map land outlines; no political boundaries"
+  }
+]

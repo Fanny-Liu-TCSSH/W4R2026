@@ -1,0 +1,74 @@
+{
+  "primary": {
+    "id": "yQ4EclnUENA",
+    "title": "寫一封信，改變生命：寫信馬拉松 25 週年",
+    "officialTitle": "寫一封信，改變生命。平凡人寫信的行動，寫信馬拉松迎來第 25 個年頭，已經聲援超過 200 人，成功改變超過 100 多人的生命！繼續加入行動，捍衛你我的人權。",
+    "publisher": "國際特赦組織台灣分會 Amnesty International Taiwan",
+    "year": 2026,
+    "publishedAt": "2026-10-22",
+    "verifiedAt": "2026-12-03",
+    "verification": [
+      "2026 官方活動頁 iframe 指向此 ID",
+      "YouTube oEmbed 核對標題與發布者 @TWAmnesty",
+      "YouTube 影片頁 publishDate 與 uploadDate 均為 2026-10-22"
+    ],
+    "sourceUrl": "https://www.amnesty.tw/take-action/writeforrights/2026"
+  },
+  "fallback": {
+    "id": "yH7qpdX1by0",
+    "title": "【文字的力量】你的文字，能夠改變生命！",
+    "publisher": "國際特赦組織台灣分會 Amnesty International Taiwan",
+    "year": 2024,
+    "note": "依教師提供的 2024 備用影片；oEmbed 已核對發布者與標題。"
+  },
+  "stories": {
+    "el-salvador": {
+      "id": "LXpAhXgEgzo",
+      "title": "2026寫信馬拉松｜在家中突然被捕、家人失聯 40 小時！揭發貪汙的薩爾瓦多人權律師為何被關押超過一年？",
+      "publisher": "國際特赦組織台灣分會 Amnesty International Taiwan",
+      "year": 2026,
+      "verifiedAt": "2026-12-03",
+      "verification": "Teacher-provided URL; title and publisher verified through YouTube oEmbed."
+    },
+    "tanzania": {
+      "id": "fyPl3i-6AbE",
+      "title": "2026寫信馬拉松｜反對黨與異議人士遭噤聲！坦尚尼亞前外交官批評政府後失蹤，強迫失蹤如何成為威權工具？立刻呼籲當局，公開亨佛萊的下落。",
+      "publisher": "國際特赦組織台灣分會 Amnesty International Taiwan",
+      "year": 2026,
+      "verifiedAt": "2026-12-03",
+      "verification": "Teacher-provided URL; title and publisher verified through YouTube oEmbed."
+    },
+    "hong-kong": {
+      "id": "iWnqbtOI76k",
+      "title": "2026寫信馬拉松｜參與一場非官方初選，竟成顛覆國家？鄒家成遭重判 12 年，香港自由如何沉淪？",
+      "publisher": "國際特赦組織台灣分會 Amnesty International Taiwan",
+      "year": 2026,
+      "verifiedAt": "2026-12-03",
+      "verification": "Teacher-provided URL; title and publisher verified through YouTube oEmbed."
+    },
+    "egypt": {
+      "id": "2fz15FhHOUc",
+      "title": "2026寫信馬拉松｜支撐她在獄中活下去的唯一力量：對 8 歲女兒的愛！埃及人權行動者的無聲抗爭",
+      "publisher": "國際特赦組織台灣分會 Amnesty International Taiwan",
+      "year": 2026,
+      "verifiedAt": "2026-12-03",
+      "verification": "Teacher-provided URL; title and publisher verified through YouTube oEmbed."
+    },
+    "tunisia": {
+      "id": "GggaQXxzigQ",
+      "title": "2026寫信馬拉松｜突尼西亞律師捍衛別人的權利，自己卻被監禁？立刻聲援阿亞齊，捍衛表達自由！",
+      "publisher": "國際特赦組織台灣分會 Amnesty International Taiwan",
+      "year": 2026,
+      "verifiedAt": "2026-12-03",
+      "verification": "Teacher-provided URL; title and publisher verified through YouTube oEmbed."
+    },
+    "mali": {
+      "id": "C3JmD5gO514",
+      "title": "2026寫信馬拉松｜直播抱怨物價太貴，竟遭判刑 10 年？17 萬粉絲馬利網紅「甜椒玫瑰」的牢獄之災",
+      "publisher": "國際特赦組織台灣分會 Amnesty International Taiwan",
+      "year": 2026,
+      "verifiedAt": "2026-12-03",
+      "verification": "Teacher-provided URL; title and publisher verified through YouTube oEmbed."
+    }
+  }
+}

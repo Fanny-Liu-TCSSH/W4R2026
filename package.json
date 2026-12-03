@@ -1,0 +1,12 @@
+{
+  "name": "what-if-it-happened-to-you-w4r2026",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "test": "node tests/acceptance.mjs",
+    "check": "node scripts/check-content.mjs",
+    "build": "node scripts/build.mjs"
+  }
+}
